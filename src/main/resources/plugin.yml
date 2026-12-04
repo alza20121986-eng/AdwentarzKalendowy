@@ -1,0 +1,23 @@
+name: AdventCalendar
+version: 1.0.0
+main: pl.adventcalendar.AdventCalendar
+api-version: 1.18
+author: ChatGPT
+description: Kalendarz adwentowy z GUI, nagrodami i wlasnym NPC.
+commands:
+  kalendarz:
+    description: Otwiera kalendarz adwentowy
+    usage: /kalendarz
+  edytujkalendarz:
+    description: Otwiera edytor kalendarza
+    usage: /edytujkalendarz
+  wybierzmiejscenakalendarza:
+    description: Ustawia NPC kalendarza w miejscu, w ktorym stoisz
+    usage: /wybierzmiejscenakalendarza
+  usunietynpc:
+    description: Usuwa NPC kalendarza
+    usage: /usunietynpc
+permissions:
+  adventcalendar.admin:
+    description: Dostep do edycji i ustawien kalendarza
+    default: op

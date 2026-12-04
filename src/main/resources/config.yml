@@ -1,0 +1,128 @@
+# Nagrody: komendy wykonywane jako konsola.
+# {player} zostanie zamienione na nick gracza.
+# Ikona to material Minecraft; nazwy materialow z Bukkit 1.18.2.
+title: "&8KALENDARZ ADWENTOWY"
+npc-name: "&c&lKALENDARZ ADWENTOWY"
+calendar-slots: [10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34, 37, 38, 39]
+rewards:
+  1:
+    icon: BARREL
+    name: "&6Prezent #1"
+    commands:
+      - "give {player} diamond 2"
+  2:
+    icon: BARREL
+    name: "&6Prezent #2"
+    commands:
+      - "give {player} golden_apple 3"
+  3:
+    icon: BARREL
+    name: "&6Prezent #3"
+    commands:
+      - "give {player} emerald 8"
+  4:
+    icon: BARREL
+    name: "&6Prezent #4"
+    commands:
+      - "give {player} iron_ingot 32"
+  5:
+    icon: BARREL
+    name: "&6Prezent #5"
+    commands:
+      - "give {player} experience_bottle 16"
+  6:
+    icon: BARREL
+    name: "&6Prezent #6"
+    commands:
+      - "give {player} diamond 3"
+  7:
+    icon: BARREL
+    name: "&6Prezent #7"
+    commands:
+      - "give {player} emerald 12"
+  8:
+    icon: BARREL
+    name: "&6Prezent #8"
+    commands:
+      - "give {player} golden_apple 4"
+  9:
+    icon: BARREL
+    name: "&6Prezent #9"
+    commands:
+      - "give {player} iron_ingot 48"
+  10:
+    icon: BARREL
+    name: "&6Prezent #10"
+    commands:
+      - "give {player} diamond 4"
+  11:
+    icon: BARREL
+    name: "&6Prezent #11"
+    commands:
+      - "give {player} emerald 16"
+  12:
+    icon: BARREL
+    name: "&6Prezent #12"
+    commands:
+      - "give {player} golden_apple 5"
+  13:
+    icon: BARREL
+    name: "&6Prezent #13"
+    commands:
+      - "give {player} diamond 5"
+  14:
+    icon: BARREL
+    name: "&6Prezent #14"
+    commands:
+      - "give {player} emerald 20"
+  15:
+    icon: BARREL
+    name: "&6Prezent #15"
+    commands:
+      - "give {player} experience_bottle 32"
+  16:
+    icon: BARREL
+    name: "&6Prezent #16"
+    commands:
+      - "give {player} diamond 6"
+  17:
+    icon: BARREL
+    name: "&6Prezent #17"
+    commands:
+      - "give {player} golden_apple 8"
+  18:
+    icon: BARREL
+    name: "&6Prezent #18"
+    commands:
+      - "give {player} emerald 24"
+  19:
+    icon: BARREL
+    name: "&6Prezent #19"
+    commands:
+      - "give {player} diamond 8"
+  20:
+    icon: BARREL
+    name: "&6Prezent #20"
+    commands:
+      - "give {player} golden_apple 10"
+  21:
+    icon: BARREL
+    name: "&6Prezent #21"
+    commands:
+      - "give {player} emerald 32"
+  22:
+    icon: BARREL
+    name: "&6Prezent #22"
+    commands:
+      - "give {player} diamond 10"
+  23:
+    icon: BARREL
+    name: "&6Prezent #23"
+    commands:
+      - "give {player} netherite_ingot 1"
+  24:
+    icon: BARREL
+    name: "&c&lPREZENT ŚWIĄTECZNY"
+    commands:
+      - "give {player} diamond 24"
+      - "give {player} netherite_ingot 2"
